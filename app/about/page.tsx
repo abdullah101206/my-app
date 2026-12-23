@@ -1,5 +1,5 @@
 "use client";
-  
+
 import React, { useState, useEffect } from "react";
 
 interface Product {
@@ -305,7 +305,8 @@ function QuickViewModal({
   product,
   onClose,
   onAddToCart,
-}: QuickViewModalProps) {
+}
+  : QuickViewModalProps) {
   const [selectedSize, setSelectedSize] = useState<string>("");
 
   useEffect(() => {
@@ -380,8 +381,8 @@ function QuickViewModal({
                     type="button"
                     onClick={() => setSelectedSize(size)}
                     className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${selectedSize === size
-                        ? "bg-[#d9ff3f] text-black border-[#d9ff3f]"
-                        : "bg-white/5 text-white border-white/10 hover:border-white/30"
+                      ? "bg-[#d9ff3f] text-black border-[#d9ff3f]"
+                      : "bg-white/5 text-white border-white/10 hover:border-white/30"
                       }`}
                   >
                     {size}
@@ -937,8 +938,8 @@ export default function AboutPage() {
                   type="button"
                   onClick={() => setSelectedTag(tag)}
                   className={`px-4 py-2.5 rounded-full text-[10px] font-extrabold tracking-[2px] uppercase transition cursor-pointer ${selectedTag === tag
-                      ? "bg-[#d9ff3f] text-black"
-                      : "bg-[#121212] text-neutral-400 border border-white/10 hover:text-white"
+                    ? "bg-[#d9ff3f] text-black"
+                    : "bg-[#121212] text-neutral-400 border border-white/10 hover:text-white"
                     }`}
                 >
                   {tag}
